@@ -1,0 +1,41 @@
+{
+  "name": "Superstore",
+  "children": [
+    {
+      "name": "2023",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q2", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q3", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q4", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] }
+      ]
+    },
+    {
+      "name": "2024",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q2", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q3", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q4", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] }
+      ]
+    },
+    {
+      "name": "2025",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q2", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q3", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q4", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] }
+      ]
+    },
+    {
+      "name": "2026",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q2", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q3", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] },
+        { "name": "Q4", "children": [{ "name": "Furniture" }, { "name": "Office Supplies" }, { "name": "Technology" }] }
+      ]
+    }
+  ]
+}
